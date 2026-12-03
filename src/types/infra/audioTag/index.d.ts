@@ -12,7 +12,7 @@ export interface IAudioTags {
 
 /**
  * 音频文件标签写入服务。
- * 调用方只依赖此接口，具体实现（当前为 taglib-wasm）可整体替换。
+ * 调用方只依赖此接口，具体实现（当前为 music-metadata）可整体替换。
  */
 export interface IAudioTagWriter {
     /** 当前实现能否写入该文件（按扩展名判断） */

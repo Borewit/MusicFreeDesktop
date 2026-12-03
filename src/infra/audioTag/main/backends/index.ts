@@ -1,1 +1,1 @@
-export { default } from './taglibWasm';
+export { default } from './musicMetadata';

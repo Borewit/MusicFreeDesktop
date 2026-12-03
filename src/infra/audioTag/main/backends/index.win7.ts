@@ -1,2 +1,2 @@
-// Win7 版（Electron 22）不写入标签：taglib-wasm 声明需要 Node 24 及以上，未在 Electron 22 上验证
+// Win7 版（Electron 22）不写入标签：music-metadata 的写入后端要求 Node.js 22 及以上。
 export { default } from './noop';

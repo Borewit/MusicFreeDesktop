@@ -110,7 +110,7 @@
         "jschardet": "^3.1.4",
         "lucide-react": "^1.80.0",
         "marked": "^18.3.0",
-        "music-metadata": "^11.16.1",
+        "music-metadata": "^13.2.1",
         "nanoid": "^5.1.16",
         "p-queue": "^9.3.5",
         "qs": "^6.17.1",
@@ -120,7 +120,6 @@
         "react-router": "^8.5.3",
         "react-virtuoso": "^4.18.24",
         "sharp": "^0.35.5",
-        "taglib-wasm": "2.5.1",
         "tinykeys": "^4.0.1",
         "webdav": "^5.10.0",
         "yauzl": "^3.4.0"

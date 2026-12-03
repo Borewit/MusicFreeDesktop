@@ -19,7 +19,6 @@ import { preloadConfig } from './config/webpack.preload.config';
  * platforms 为空表示所有平台都需要。
  */
 const RUNTIME_PACKAGES: { name: string; platforms?: string[] }[] = [
-    { name: 'taglib-wasm' },
     // 只有 Windows 的任务栏缩略图和原生托盘菜单用到
     { name: 'sharp', platforms: ['win32'] },
 ];
